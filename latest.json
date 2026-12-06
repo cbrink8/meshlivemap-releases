@@ -1,6 +1,6 @@
 {
-  "version": "1.24",
-  "notes": "Phones: messages have room again (buttons are under More, lists fold up).",
+  "version": "1.25",
+  "notes": "New: Check for updates button in About. Phones: messages have room again.",
   "windows": "https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Setup.exe",
   "android": "https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Android.apk"
 }
