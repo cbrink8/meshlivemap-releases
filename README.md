@@ -12,6 +12,8 @@ Go to **[Latest release](https://github.com/cbrink8/meshlivemap-releases/release
 
 Read `READ-ME-FIRST.txt` (also in the zip) before you start.
 
+**Fire department / first responders:** print the **[Fire Department Quick Guide (PDF)](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/Fire-Department-Quick-Guide.pdf)**: SOS, team status, check-ins, roll call, map pins, grid positions and the incident log, plus pocket cards to cut out.
+
 Windows may say "Windows protected your PC" because the app isn't signed: press **More info**, then **Run anyway**.
 
 ## Good to know
