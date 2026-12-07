@@ -24,6 +24,10 @@
   <a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/Fire-Department-Quick-Guide.pdf"><b>📄 Fire Department Quick Guide</b></a>
 </p>
 
+<p align="center">
+  <img src="assets/screenshot-desktop.png" width="900" alt="Mesh Live Map on Windows: the map of radios around Corry with lines showing how each message traveled, and the public chat beside it">
+</p>
+
 ---
 
 ## What it does
@@ -40,6 +44,15 @@ Mesh Live Map connects to your Meshtastic radio and shows the whole mesh around 
 | ⛰️ **Line of sight** | Check whether hills block the signal between two points before you put up an antenna. |
 | 📺 **Command post** | A full-screen station view for a TV, and a view-only map for other screens in the house. |
 | 👋 **Easy setup** | A brand-new radio is set up by typing your name. A large-text "Big & simple" mode is one tap away. |
+
+<table>
+  <tr>
+    <td align="center" width="32%"><img src="assets/screenshot-phone.png" alt="Mesh Live Map on an Android phone"><br><sub><b>Android</b>, connected to the radio by Bluetooth</sub></td>
+    <td align="center"><img src="assets/screenshot-command-post.png" alt="The command post screen: a big clock, team check-ins, team status and map pins beside the map"><br><sub><b>Command post</b>: check-ins, team status and map pins on a station TV</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Screenshots show a made-up demo mesh. The names and positions are not real radios.</sub></p>
 
 ## Getting started
 
