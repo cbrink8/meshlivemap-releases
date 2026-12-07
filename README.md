@@ -42,7 +42,7 @@ Mesh Live Map connects to your Meshtastic radio and shows the whole mesh around 
 | 📡 **Radio reach** | Tap any hilltop, roof or radio to see where a radio there could be heard over the hills. A quick way to choose where the next router goes. |
 | ⛰️ **Line of sight** | Check whether hills block the signal between two points before you put up an antenna. |
 | 🌦️ **Weather** | Moving weather radar and National Weather Service warnings for your area. A Windows PC can also send warnings over the mesh to friends without internet or cell service. |
-| 📺 **Command post** | A full-screen station view for a TV: incident mode with a running clock and timed PAR roll calls, and a card for each crew member that turns red when someone goes quiet. Plus a view-only map for other screens in the house. |
+| 📺 **Command post** | A full-screen station view for a TV: incident mode with a running clock and timed PAR roll calls, a card for each crew member that turns red when someone goes quiet, and live wind and weather (where the smoke will drift, humidity, wind shifts, Red Flag warnings, sunset). Plus a view-only map for other screens in the house. |
 | 👋 **Easy setup** | A brand-new radio is set up by typing your name. A large-text "Big & simple" mode is one tap away. |
 
 <table>
