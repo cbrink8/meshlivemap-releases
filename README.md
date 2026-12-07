@@ -20,8 +20,6 @@
   <a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Setup.exe"><b>⬇ Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Android.apk"><b>⬇ Download for Android</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/Fire-Department-Quick-Guide.pdf"><b>📄 Fire Department Quick Guide</b></a>
 </p>
 
 <p align="center">
@@ -70,15 +68,11 @@ Mesh Live Map connects to your Meshtastic radio and shows the whole mesh around 
 
 **3. Plug in or pair your radio.** If it's brand new, the app asks for your name and sets it up for the Corry mesh.
 
-The full instructions are in [`READ-ME-FIRST.txt`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/READ-ME-FIRST.txt). Both apps, the instructions and the quick guide are also in one [`MeshLiveMap.zip`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap.zip).
+The full instructions are in [`READ-ME-FIRST.txt`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/READ-ME-FIRST.txt). Both apps and the instructions are also in one [`MeshLiveMap.zip`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap.zip).
 
 ## Updates
 
 Once installed, the app checks this page for new versions and shows a blue **"ready"** bar when one is out. Your messages and settings are kept. You can also check any time from **About → Check for updates**. See the [release history](https://github.com/cbrink8/meshlivemap-releases/releases) for what changed in each version.
-
-## For fire departments and first responders
-
-The **[Fire Department Quick Guide](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/Fire-Department-Quick-Guide.pdf)** is a 4-page printable PDF covering SOS, team status, check-ins, roll call, map pins, US National Grid positions, the incident log and the station's incident mode, plus cut-out pocket cards.
 
 > [!IMPORTANT]
 > Mesh Live Map is a **backup and coordination tool**. It does not replace 911, dispatch or official emergency radios. Messages over the mesh can be delayed or lost.
