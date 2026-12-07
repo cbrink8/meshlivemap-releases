@@ -44,13 +44,13 @@ Mesh Live Map connects to your Meshtastic radio and shows the whole mesh around 
 | 📡 **Radio reach** | Tap any hilltop, roof or radio to see where a radio there could be heard over the hills. A quick way to choose where the next router goes. |
 | ⛰️ **Line of sight** | Check whether hills block the signal between two points before you put up an antenna. |
 | 🌦️ **Weather** | Moving weather radar and National Weather Service warnings for your area. A Windows PC can also send warnings over the mesh to friends without internet or cell service. |
-| 📺 **Command post** | A full-screen station view for a TV, and a view-only map for other screens in the house. |
+| 📺 **Command post** | A full-screen station view for a TV: incident mode with a running clock and timed PAR roll calls, and a card for each crew member that turns red when someone goes quiet. Plus a view-only map for other screens in the house. |
 | 👋 **Easy setup** | A brand-new radio is set up by typing your name. A large-text "Big & simple" mode is one tap away. |
 
 <table>
   <tr>
     <td align="center" width="32%"><img src="assets/screenshot-phone.png" alt="Mesh Live Map on an Android phone"><br><sub><b>Android</b>, connected to the radio by Bluetooth</sub></td>
-    <td align="center"><img src="assets/screenshot-command-post.png" alt="The command post screen: a big clock, team check-ins, team status and map pins beside the map"><br><sub><b>Command post</b>: check-ins, team status and map pins on a station TV</sub></td>
+    <td align="center"><img src="assets/screenshot-command-post.png" alt="The command post screen: an incident clock with PAR roll call results and a card for each crew member beside the map"><br><sub><b>Command post</b>: incident clock, PAR roll calls and crew cards on a station TV</sub></td>
   </tr>
 </table>
 
@@ -78,7 +78,7 @@ Once installed, the app checks this page for new versions and shows a blue **"re
 
 ## For fire departments and first responders
 
-The **[Fire Department Quick Guide](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/Fire-Department-Quick-Guide.pdf)** is a 4-page printable PDF covering SOS, team status, check-ins, roll call, map pins, US National Grid positions and the incident log, plus cut-out pocket cards.
+The **[Fire Department Quick Guide](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/Fire-Department-Quick-Guide.pdf)** is a 4-page printable PDF covering SOS, team status, check-ins, roll call, map pins, US National Grid positions, the incident log and the station's incident mode, plus cut-out pocket cards.
 
 > [!IMPORTANT]
 > Mesh Live Map is a **backup and coordination tool**. It does not replace 911, dispatch or official emergency radios. Messages over the mesh can be delayed or lost.
