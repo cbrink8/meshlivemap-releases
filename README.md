@@ -48,7 +48,7 @@ Mesh Live Map connects to your Meshtastic radio and shows the whole mesh around 
 <table>
   <tr>
     <td align="center" width="32%"><img src="assets/screenshot-phone.png" alt="Mesh Live Map on an Android phone"><br><sub><b>Android</b>, connected to the radio by Bluetooth</sub></td>
-    <td align="center"><img src="assets/screenshot-command-post.png" alt="The command post screen: an incident clock with PAR roll call results and a card for each crew member beside the map"><br><sub><b>Command post</b>: incident clock, PAR roll calls and crew cards on a station TV</sub></td>
+    <td align="center"><img src="assets/screenshot-command-post.png" alt="The command post screen: an incident clock with PAR roll call results, a wind and weather box with a Red Flag Warning, and crew cards beside a map with a wind compass"><br><sub><b>Command post</b>: incident clock, PAR roll calls, wind and weather, and crew cards on a station TV</sub></td>
   </tr>
 </table>
 
