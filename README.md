@@ -42,13 +42,13 @@ Mesh Live Map connects to your Meshtastic radio and shows the whole mesh around 
 | 📡 **Radio reach** | Tap any hilltop, roof or radio to see where a radio there could be heard over the hills. A quick way to choose where the next router goes. |
 | ⛰️ **Line of sight** | Check whether hills block the signal between two points before you put up an antenna. |
 | 🌦️ **Weather** | Moving weather radar and National Weather Service warnings for your area. A Windows PC can also send warnings over the mesh to friends without internet or cell service. |
-| 📺 **Command post** | A full-screen station view for a TV: incident mode with a running clock and timed PAR roll calls, a card for each crew member that turns red when someone goes quiet, live wind and weather (where the smoke will drift, humidity, wind shifts, Red Flag warnings, sunset), and a live map with a trail behind each moving radio that keeps the whole team in view. Plus a view-only map for other screens in the house. |
+| 📺 **Command post** | A full-screen station view for a TV: incident mode with a running clock and timed PAR roll calls, a card for each crew member that turns red when someone goes quiet, live wind and weather (where the smoke will drift, humidity, wind shifts, Red Flag warnings, sunset), a live map with a trail behind each moving radio that keeps the whole team in view, and a scrolling LIVE ticker of team activity along the bottom. Plus a view-only map for other screens in the house. |
 | 👋 **Easy setup** | A brand-new radio is set up by typing your name. A large-text "Big & simple" mode is one tap away. |
 
 <table>
   <tr>
     <td align="center" width="32%"><img src="assets/screenshot-phone.png" alt="Mesh Live Map on an Android phone"><br><sub><b>Android</b>, connected to the radio by Bluetooth</sub></td>
-    <td align="center"><img src="assets/screenshot-command-post.png" alt="The command post screen: an incident clock with PAR roll call results, a wind and weather box with a Red Flag Warning, and crew cards beside a map with a wind compass and the trail of a moving truck"><br><sub><b>Command post</b>: incident clock, PAR roll calls, wind and weather, crew cards and live trails on a station TV</sub></td>
+    <td align="center"><img src="assets/screenshot-command-post.png" alt="The command post screen: an incident clock with PAR roll call results, a wind and weather box with a Red Flag Warning, and crew cards beside a map with a wind compass and the trail of a moving truck, with a scrolling LIVE ticker of team activity along the bottom"><br><sub><b>Command post</b>: incident clock, PAR roll calls, wind and weather, crew cards, live trails and the LIVE ticker on a station TV</sub></td>
   </tr>
 </table>
 
