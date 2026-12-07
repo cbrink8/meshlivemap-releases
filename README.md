@@ -41,7 +41,9 @@ Mesh Live Map connects to your Meshtastic radio and shows the whole mesh around 
 | 🆘 **SOS** | One button sends an emergency alert with your position. Everyone on the channel gets a repeating alarm until someone responds. |
 | 📟 **Team tools** | Team status, timed check-ins with missed-check-in alarms, roll call, shared map pins and a printable incident log. |
 | 📶 **Coverage and replay** | See where the mesh reaches, and replay the last week of activity on the map. |
+| 📡 **Radio reach** | Tap any hilltop, roof or radio to see where a radio there could be heard over the hills. A quick way to choose where the next router goes. |
 | ⛰️ **Line of sight** | Check whether hills block the signal between two points before you put up an antenna. |
+| 🌦️ **Weather** | Moving weather radar and National Weather Service warnings for your area. A Windows PC can also send warnings over the mesh to friends without internet or cell service. |
 | 📺 **Command post** | A full-screen station view for a TV, and a view-only map for other screens in the house. |
 | 👋 **Easy setup** | A brand-new radio is set up by typing your name. A large-text "Big & simple" mode is one tap away. |
 
@@ -89,12 +91,13 @@ In the app, press **About → 📨 Problem report** and send the report to Chuck
 
 - The app talks to your own radio. It has no accounts, no ads and no tracking.
 - Private channel messages are encrypted by the radios, and channel keys stay on your devices.
-- The app itself only goes online for map pictures and the update check on this page. Voice typing (🎤) uses your phone's or web browser's own speech service.
+- The app itself only goes online for map pictures, weather (radar from Iowa State University and warnings from the National Weather Service, which is told only your area, rounded to about half a mile) and the update check on this page. Voice typing (🎤) uses your phone's or web browser's own speech service.
 
 ---
 
 <p align="center">
   <sub>A Chuck's Place project · Corry, PA<br>
   Not affiliated with or endorsed by the Meshtastic project. Meshtastic® is a registered trademark of Meshtastic LLC.<br>
-  Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Built-in map from <a href="https://protomaps.com">Protomaps</a> · Elevation from <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain Tiles</a></sub>
+  Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Built-in map from <a href="https://protomaps.com">Protomaps</a> · Elevation from <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain Tiles</a><br>
+  Radar from the <a href="https://mesonet.agron.iastate.edu/">Iowa Environmental Mesonet</a> · Warnings from the <a href="https://www.weather.gov/">National Weather Service</a></sub>
 </p>
