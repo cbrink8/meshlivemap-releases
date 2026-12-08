@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest"><b>What's new in the latest version</b></a> · Windows 10 and 11 · Android 8 and newer · No accounts, no ads, no tracking</sub>
+  <sub><a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest"><b>What's new in the latest version</b></a> · <a href="#-choosing-a-radio"><b>Which radio should I buy?</b></a> · Windows 10 and 11 · Android 8 and newer · No accounts, no ads, no tracking</sub>
 </p>
 
 <br>
@@ -113,9 +113,28 @@ A full-screen station view for a TV. Start an **incident** and get a running clo
 | 🔠 **Big & simple** | Large text and fewer buttons, one tap away. |
 | 📨 **Problem report** | One button collects the details needed to sort out a problem, without your messages, channel keys or locations. |
 
+## 📻 Choosing a radio
+
+Any Meshtastic radio works with the app and with the Corry mesh. Most people pick one of these three kinds:
+
+| | Best for | About | What to know |
+|---|---|---|---|
+| 🪪 **Pocket tracker**<br><sub>for example the SenseCAP Card Tracker T1000-E</sub> | **Most people.** Carry it in a pocket, a bag or the truck. | $40 | GPS and battery built in, and waterproof. Charge it and go. Pairs with the Android app by Bluetooth. |
+| 🔧 **Bare board**<br><sub>for example the Heltec WiFi LoRa 32 V4</sub> | People who like to tinker, or a radio that sits by the PC. | $20–$35 for the board, $45–$50 with a case and battery | The cheapest way in, but it needs a case and a battery, sold separately or as a kit. Has USB and Wi-Fi, so it works well with the Windows app. |
+| ☀️ **Solar relay**<br><sub>for example the SenseCAP Solar Node P1 or P1-Pro</sub> | A roof, barn, tower or hilltop. | $70 (P1) to $95 (P1-Pro) | Weatherproof and runs on sunshine. The P1 needs four 18650 batteries added. The P1-Pro comes with batteries and GPS. **One radio up high helps everyone's messages go farther.** |
+
+<sub>Prices are typical as of December 2026, before shipping and tax, and they change often. This page doesn't link to shops and earns nothing from sales.</sub>
+
+> [!WARNING]
+> **In the US, buy the 915 MHz version.** Radios sold as 433 MHz or 868 MHz can't talk to the Corry mesh, and the cheapest listings are often the wrong one.
+
+- **Screw the antenna on before you turn the radio on.** Powering up without an antenna can damage it.
+- **Not sure about a model?** Check that it's on the official [Meshtastic list of supported radios](https://meshtastic.org/docs/hardware/devices/).
+- **Read the listing closely.** Some include the GPS, battery, case and antenna, and some don't.
+
 ## 🚀 Getting started
 
-**1. Get a Meshtastic radio.** Screw the antenna on before powering it up.
+**1. Get a Meshtastic radio.** New to this? See [Choosing a radio](#-choosing-a-radio). Screw the antenna on before powering it up.
 
 **2. Install the app.**
 
