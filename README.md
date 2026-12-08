@@ -9,11 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/cbrink8/meshlivemap-releases?label=latest%20version&color=22d3ee&labelColor=0b1220"></a>
-  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-60a5fa?labelColor=0b1220">
-  <img alt="Android 8 and newer" src="https://img.shields.io/badge/Android-8%2B-4ade80?labelColor=0b1220">
-  <img alt="Works offline" src="https://img.shields.io/badge/works-offline-fbbf24?labelColor=0b1220">
-  <img alt="No accounts, no ads, no tracking" src="https://img.shields.io/badge/no%20accounts%20%C2%B7%20no%20ads-f472b6?labelColor=0b1220">
+  <sub><a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest"><b>What's new in the latest version</b></a> · Windows 10 and 11 · Android 8 and newer · No accounts, no ads, no tracking</sub>
 </p>
 
 <br>
