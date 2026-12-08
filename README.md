@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest"><b>What's new in the latest version</b></a> · <a href="#-choosing-a-radio"><b>Which radio should I buy?</b></a> · Windows 10 and 11 · Android 8 and newer · No accounts, no ads, no tracking</sub>
+  <sub><a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest"><b>What's new in the latest version</b></a> · <a href="#-choosing-a-radio"><b>Which radio should I buy?</b></a> · <a href="https://www.facebook.com/share/1EkwDjZv51/"><b>Corry Area Mesh on Facebook</b></a> · Windows 10 and 11 · Android 8 and newer · No accounts, no ads, no tracking</sub>
 </p>
 
 <br>
@@ -157,7 +157,7 @@ Once installed, the app checks this page for new versions and shows a blue **"re
 
 ## 🙋 Need help?
 
-Questions about the app or the Corry mesh? Email **[corryareamesh@gmail.com](mailto:corryareamesh@gmail.com)**.
+Questions about the app or the Corry mesh? Email **[corryareamesh@gmail.com](mailto:corryareamesh@gmail.com)**. For news and tips, follow the **[Corry Area Mesh on Facebook](https://www.facebook.com/share/1EkwDjZv51/)**.
 
 Something not working? In the app, press **About → 📨 Problem report** and email the report to the same address. It includes the app and radio details needed to sort out a problem, but not your messages, channel keys or locations.
 
