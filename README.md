@@ -6,6 +6,8 @@
   <a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Setup.exe"><img alt="Download for Windows" src="assets/btn-windows.svg" height="64"></a>
   &nbsp;&nbsp;
   <a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Android.apk"><img alt="Download for Android" src="assets/btn-android.svg" height="64"></a>
+  <br><br>
+  <a href="https://cbrink8.github.io/meshlivemap-releases/"><img alt="Try it live in your browser" src="assets/btn-demo.svg" height="64"></a>
 </p>
 
 <p align="center">
