@@ -157,7 +157,9 @@ Once installed, the app checks this page for new versions and shows a blue **"re
 
 ## 🙋 Need help?
 
-In the app, press **About → 📨 Problem report** and send the report to Chuck. It includes the app and radio details needed to sort out a problem, but not your messages, channel keys or locations.
+Questions about the app or the Corry mesh? Email **[corryareamesh@gmail.com](mailto:corryareamesh@gmail.com)**.
+
+Something not working? In the app, press **About → 📨 Problem report** and email the report to the same address. It includes the app and radio details needed to sort out a problem, but not your messages, channel keys or locations.
 
 ## 🔒 Privacy
 
