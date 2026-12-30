@@ -118,7 +118,7 @@ A full-screen station view for a TV. Start an **incident** and get a running clo
 | | |
 |---|---|
 | 🗺️ **Live map** | Every radio your mesh can hear, with signal strength, battery and the path each message took. |
-| 💬 **Messaging** | Public chat, private channels and direct messages. Share a channel with a QR code. Talk instead of typing with 🎤, and have messages read aloud with 🔊. |
+| 💬 **Messaging** | Public chat, private channels and direct messages to anyone in the list, even if they don't share their location. Share a channel with a QR code. Talk instead of typing with 🎤, and have messages read aloud with 🔊. |
 | 📟 **Team tools** | Team status, timed check-ins with missed-check-in alarms, roll call, shared map pins and a printable incident log. |
 | 🧭 **Where am I** | Your position as USNG grid, latitude and longitude, and degrees, minutes and seconds. Distance and direction to every radio and pin. |
 | 🖥️ **Other screens** | A view-only map for other screens in the house, protected by a key. |
@@ -153,10 +153,12 @@ Any Meshtastic radio works with the app and with the Corry mesh. Most people pic
 | | Windows PC | Android phone |
 |---|---|---|
 | **Download** | [`MeshLiveMap-Setup.exe`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Setup.exe) | [`MeshLiveMap-Android.apk`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap-Android.apk) |
-| **Connects by** | USB cable or Wi-Fi | Bluetooth |
+| **Connects by** | USB cable or Wi-Fi | Bluetooth or Wi-Fi |
 | **Install** | Run the file and click **Next**. If Windows says *"Windows protected your PC"*, click **More info**, then **Run anyway**. | Open the file and tap **Install**. You may need to allow installs from your browser or Files app. |
 
-**3. Plug in or pair your radio.** If it's brand new, the app asks for your name and sets it up for the Corry mesh.
+**3. Plug in or pair your radio.** If it's brand new, plug it into the Windows computer first, so the program can put Meshtastic on it. Then it asks for your name and sets it up for the Corry mesh.
+
+**Would you rather watch?** There are short [how-to videos on YouTube](https://www.youtube.com/playlist?list=PLa3mljxk_9-M), starting with Getting Started.
 
 The full instructions are in [`READ-ME-FIRST.txt`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/READ-ME-FIRST.txt). Both apps and the instructions are also in one [`MeshLiveMap.zip`](https://github.com/cbrink8/meshlivemap-releases/releases/latest/download/MeshLiveMap.zip).
 
