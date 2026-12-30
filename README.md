@@ -12,15 +12,15 @@
 
 ## 📻 Brand-new radio? Start here
 
-A lot of new radios don't come with Meshtastic on them. Until it's put on, no app can find the radio, this one or the official one. You only have to do it once.
+**1. Download and install Mesh Live Map** on a Windows computer.<br>
+Click the Windows button above, open the file, and click through to Finish. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. It says that because the program is new.
 
-1. Screw the antenna on before you plug the radio in.
-2. Download Mesh Live Map on a **Windows computer** and open it. A phone can't do this part.
-3. Plug the radio in with a USB data cable and give it about a minute.
-4. When it asks if the radio is brand new, click **Yes** and pick your radio from the list. It takes about 3 minutes.
-5. Type your name, and you're on the mesh. Now you can use it with your phone too.
+**2. Plug the radio into the computer** with a USB data cable.<br>
+Screw the antenna on first.
 
-Does the screen already say Meshtastic? Then skip this and just connect.
+**That's it. The program takes it from there.** It finds your radio, puts Meshtastic on it if it needs it (about 3 minutes), then asks your name and gets you on the mesh. After that you can use the radio with your phone too.
+
+<sub>Nothing happening after a minute or two? Try another cable. A lot of USB cables only charge and don't carry data. A phone can't put Meshtastic on a new radio, so you need the Windows computer for that part. If your radio already works, the program just connects to it.</sub>
 
 <p align="center">
   <sub><a href="https://github.com/cbrink8/meshlivemap-releases/releases/latest"><b>What's new in the latest version</b></a> · <a href="#-choosing-a-radio"><b>Which radio should I buy?</b></a> · <a href="https://www.facebook.com/share/1EkwDjZv51/"><b>Corry Area Mesh on Facebook</b></a> · Windows 10 and 11 · Android 8 and newer · No accounts, no ads, no tracking</sub>
